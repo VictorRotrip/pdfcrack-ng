@@ -1,6 +1,7 @@
 *.1
 /SECRET.pdf
 /SECRET2.pdf
+/build/
 /cmake-build-debug
 /cmake-build-release
 !.gitignore
